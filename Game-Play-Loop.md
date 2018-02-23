@@ -1,4 +1,3 @@
-## Game Play Loop
 ### 1. Team Placement
 
 As players are loaded into the match they are placed in a team
