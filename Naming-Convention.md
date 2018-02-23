@@ -1,12 +1,12 @@
-**Type** = (Albedo, Metal, Rough, Normal, Height, Occlusion)
+TEXTURE NAMES = (Albedo, Metal, Rough, Normal, Height, Occlusion)
 
 AssetName_**Mesh**
 
-AssetName_Texture_**Type**
+AssetName_**Texture_Type**
 
 AssetName@**Animation**
 
-# Example:
+###  Examples:
 
 LightTank_Mesh
 
