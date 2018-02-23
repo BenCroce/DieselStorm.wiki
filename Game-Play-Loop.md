@@ -1,11 +1,12 @@
 ### 1. Team Placement
 
-As players are loaded into the match they are placed in a team
-Team will try to remain balanced so a player that joins will be placed on the team with the least players. If teams are even it is put in whichever team it finds first *
+As players are loaded into the match they are placed into teams.
+Team will try to remain balanced so a player that joins will be placed on the team with the least players. 
+If teams are even it is put in whichever team it finds first.
 
 ### 2. Role Select
 
-Players will select a role to play as a commander, if one has not been selected yet, or a tank unit.
+Players select their role, as a commander if one has not been selected yet, or a tank unit.
 
 ### 3. Unit Deploy
 
