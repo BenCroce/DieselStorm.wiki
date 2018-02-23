@@ -1,9 +1,8 @@
 Commander uses ping commands to order around tanks.
-### Order issuing:
+### Commander Order issuing:
 1. Commander selects units individually (hotkey to select entire team)
-2. 
-
-Tank crews get [incentive] for following orders.
+2. Orders issued will go only to selected units
+3. Tank crews get [incentive] for executing orders
 
 # Pings
 
