@@ -37,7 +37,7 @@
 
 
 ## Hover Movement
-* Speed: TBD
+* Speed: TBD (Slower than Light Tank)
 * Realistic acceleration
 * Tank turns with A&D
 * No strafing
