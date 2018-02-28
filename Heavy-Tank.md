@@ -39,7 +39,7 @@
 ## Hover Movement
 * Speed: TBD (Faster than Heavy Tank)
 * Realistic acceleration
-* Tank rotates with A&D
+* Tank turnss with A&D
 * No strafing
 ## Turret Movement
 * Swivel and Pitch move to meet mouse pointer
