@@ -11,6 +11,7 @@
 * If HP reaches 0:
 
 1. Core HP is made 100% vulnerable in this zone
+2. Other possible penalties*
 
 **Side Engines**
 
@@ -40,7 +41,7 @@
 * HP: TBD
 * If HP reaches 0:
 1. Core HP shielding is unaffected 
-2. Ping Commands disabled; quick chat only****
+2. Ping Commands disabled; quick chat only*
 
 **Turret shield**
 * HP: TBD
