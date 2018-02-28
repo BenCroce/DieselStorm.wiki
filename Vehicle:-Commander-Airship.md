@@ -23,7 +23,7 @@
 2. X% Loss of vertical control
 3. Maximum altitude lowers
 
-**Tail shield**
+**Tail Control**
 
 * HP: TBD (Weakest)
 
