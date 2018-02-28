@@ -68,4 +68,5 @@
 
 ## Loudouts and Equipment
 * Heavy Weaponry Options
-* Heavy Equipment Options
+* Supply Drop
+* Bomb Drop
