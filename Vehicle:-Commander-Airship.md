@@ -32,16 +32,16 @@
 **Turret shield**
 * HP: TBD
 * If HP reaches 0:
-1. Core HP is made 50% vulnerable in this zone
+1. Core HP shielding is unaffected 
 2. Turret disabled
 
 
 ## Hover Movement
-* Speed: TBD (Faster than Heavy Tank)
+* Speed: TBD
 * Realistic acceleration
-* Tank turnss with A&D
+* Tank turns with A&D
 * No strafing
-## Turret Movement
+## Turret Use
 * Swivel and Pitch move to meet mouse pointer
 ## Loudouts and Equipment
 * Heavy Weaponry Options
