@@ -49,12 +49,12 @@
 2. Turret disabled
 
 ## Camera (design option 1)
-* Bridge Cam: 3rd person view (Recommended for moving ship)
+* Bridge Cam: 3rd person camera positioned above and behind (Recommended for moving ship)
 * Observation Deck Cam: 1st person (wide FOV from ship underside; recommended for issuing commands, can be disabled)
 * Turret Cam: 1st person (To use turret, disabled upon turret destruction)
 
 ## Camera (design option 2:)
-* A single 3rd person camera positioned underside ship
+* A single 3rd person camera positioned underside ship for all purposes
 
 ## Movement
 * Speed: TBD
