@@ -1,4 +1,4 @@
-# Game Type: Conquest
+# Game Play Loop
 
 ### 1. Team Placement
 
