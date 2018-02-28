@@ -1,4 +1,4 @@
-#Game Type: Conquest
+# Game Type: Conquest
 
 ### 1. Team Placement
 
