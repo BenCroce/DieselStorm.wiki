@@ -1,0 +1,2 @@
+* Flak cannons will fight for a specific team depending on the state of its ownership status
+* Ownership state determines which team it will fight for and can be linked to and changed by [Capture Points](https://github.com/BenCroce/DieselStorm/wiki/Map-Object:-Capture-Point-(CP))
