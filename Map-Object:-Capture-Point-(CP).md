@@ -2,10 +2,12 @@
 Alphabetical (A, B, C, etc)
 
 ## Capture Meter
-* | Team 1 / Neutral / Team 2 |
+* Has one state of ownership for each team, as well as a neutral state in the middle
+* Starts out Neutral at the beginning of the game
 
-### Phases
-1. Begins game in neutral state
-2. Putting a tank in the capture area (X Distance from CP) will push meter to capture it for that tank's team
-3. If both teams have any number of tanks in the circle at the same time, Capture Meter will freeze
-4. If 
+### Capturing
+* A meter is drained and brought to neutral before it is filled and captured by a different team
+  * Fully filling a capture meter will change ownership state to that team
+  * Fully draining a capture meter will change ownership state to neutral
+* If a team leaves the capture area mid-capture, meter will refill for drain for whichever ownership state it's still under
+* If both teams are inside capture area, meter will freeze
