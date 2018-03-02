@@ -1,4 +1,9 @@
-TEXTURE NAMES = (Albedo, Metal, Rough, Normal, Height, Occlusion)
+## Branch and Scene naming
+Exactly the same as ticket
+
+## Asset Names
+
+TEXTURE NAMES = (Albedo, Normal, Height, ORM (Occlusion, Rough, Metallic))
 
 AssetName_**Mesh**
 
