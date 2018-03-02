@@ -29,6 +29,11 @@
 1. Core HP is made 100% vulnerable in this zone
 2. Movement disabled if destroyed
 
+**Underside Hover Thrusts**
+* HP: TBD
+* If HP reaches 0:
+1. Movement disabled
+
 **Turret shield**
 * HP: TBD
 * If HP reaches 0:
