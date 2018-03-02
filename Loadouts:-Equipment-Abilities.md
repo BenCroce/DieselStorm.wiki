@@ -4,7 +4,8 @@
 * Press [ability key] to use
 * Sends out a smoke screen particle effect from all sides of the tank.
 * Un-marks tank from enemy's UI pings
-
+## Towing Cable
+* Used to grapple onto and drag other tanks
 
 # Commander Airship
 ## Resupply drop
