@@ -6,7 +6,7 @@
 * Un-marks tank from enemy's UI pings
 ## Towing Cable
 * Used to grapple onto and drag other tanks
-* Useful for dragging disabled teammates
+* Especially useful for dragging disabled teammates, or giving heavy tanks a boost
 
 # Commander Airship
 ## Resupply drop
