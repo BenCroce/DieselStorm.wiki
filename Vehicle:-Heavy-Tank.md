@@ -40,14 +40,22 @@
 1. Core HP shielding is unaffected 
 2. Turret disabled
 
+## Movement
 
-## Hover Movement
-* Speed: TBD (Slower than Light Tank)
+**Hover**
+* Forward Speed: TBD (Slower than light tank)
+* Strafe Speed: TBD
 * Realistic acceleration
 * Tank turns with A&D
-* No strafing
-## Turret Use
-* Swivel and Pitch move to meet mouse pointer
+* Can strafe right and left with Q&E (?)
+
+**Turret**
+* Aim follows mouse
+  * Min/Max Pitch: 
+  * Min/Max Yaw: 
+  * Yaw Speed:
+  * Pitch Speed:
+
 ## Loudouts and Equipment
 * Heavy Weaponry Options
 * Heavy Equipment Options
