@@ -66,7 +66,7 @@
 * Switch to use camera
 * Swivel and Pitch move to meet mouse pointer
 
-## Loudouts and Equipment
-* Heavy Weaponry Options
-* Supply Drop
+## [Abilities](https://github.com/BenCroce/DieselStorm/wiki/Loadouts:-Abilities) 
+* Turret has ammo options: See [ammunition](https://github.com/BenCroce/DieselStorm/wiki/Loadouts:--Ammo)
+* Supply Drops
 * Bomb Drop
