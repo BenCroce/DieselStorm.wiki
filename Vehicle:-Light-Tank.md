@@ -43,10 +43,10 @@
 
 **Turret**
 * Aim follows mouse
-  * Min/Max Pitch: 
-  * Min/Max Yaw: 
-  * Yaw Speed:
-  * Pitch Speed:
+* Min/Max Pitch: 
+* Min/Max Yaw: 0
+* Pitch Speed:
+* Yaw Speed: 0
 
 ## Loadouts and Equipment
 * Light Mag Options
