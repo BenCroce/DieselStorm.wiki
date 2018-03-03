@@ -18,24 +18,19 @@ Tanks hold a certain amount of mags which hold a certain amount of shells, depen
 # Shell Types (theoretically what players see)
 All varieties come in Light and Heavy, Heavy versions doing more damage with longer range
 
-* Armor Piercing (AP) Does more core damage, long range
+* AP - Armor Piercing
+  * Does more core damage, long range
   * Bypasses x% of shields to do core damage
   * Long Range
 
-* Armor Piercing Capped (APC) 
+* APC - Armor Piercing Capped
   * Bypasses x% of shields to do core damage
-  * Flat cap means wider angle of penetration
+  * Flat cap means less chance of ricochet--wider angle of penetration
   * Shorter range - due to flat cap
 
-* High Explosive (HE)
-  * Effective against outer shielding and theoretically softer targets
+* HE - High Explosive 
+  * Effective against outer shielding and softer targets (undercarriage)
 
-* Semi-Armor Piercing High Explosive (SAPHE)
-  * Same as HE but with some core damage
+* HEAT - High Explosive Anti Tank (High Explosive Armor Piercing)
+  * Same as HE but with some armor piercing
   * Less per mag
-
-
-* High Explosive Armor Piercing (HEAP)
-  * Effective against outer shields as well as core - Basically AP and HE in one
-  * Least per mag
-
